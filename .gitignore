@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+*.log
+
+# commercial fonts must not go to the public repo
+public/fonts/NK57*
+public/fonts/Univers*
+tsconfig.tsbuildinfo
+.claude/settings.local.json
+
+# client design exports / Figma renders: kept out of the public repo
+exhale-assets/
+reference/

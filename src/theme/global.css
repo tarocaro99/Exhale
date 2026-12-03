@@ -1,0 +1,83 @@
+@import './tokens.css';
+@import './typography.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background: #000;
+  color: var(--text);
+  font-family: var(--font-grotesk);
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+/* §7.10: no selection / callouts / tap highlight on chrome. Inputs opt back in. */
+body {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+input,
+textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+img,
+svg {
+  display: block;
+}
+
+/* Shared pressed-state (§7.8). Applied by <Pressable>. */
+.pressable {
+  transition: opacity 120ms ease, transform 120ms ease;
+}
+.pressable:active,
+.pressable[data-pressed='true'] {
+  opacity: var(--press-opacity);
+}
+
+/* Utility: enlarge hit area to ≥44pt without changing visual size (§7.3). */
+.hit44 {
+  position: relative;
+}
+.hit44::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: max(100%, 44px);
+  height: max(100%, 44px);
+  transform: translate(-50%, -50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

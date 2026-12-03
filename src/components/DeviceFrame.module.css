@@ -1,0 +1,57 @@
+/* Phone (default): full-bleed, real safe areas. */
+.page {
+  position: fixed;
+  inset: 0;
+  background: #000;
+}
+.frame {
+  position: absolute;
+  left: 0;
+  top: 0;
+  /* Laid out on the 402pt design canvas; DeviceFrame.tsx zooms it to the screen width and sets the height. */
+  width: var(--frame-w);
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  /* Safe areas are in screen px; divide by the zoom so they stay the right physical size. */
+  /* Top inset used by Screen: the area the status bar occupies. */
+  --top-inset: calc(env(safe-area-inset-top, 0px) / var(--z, 1));
+  /* Home-indicator inset used by TabBar (49 + inset = 84 on Face ID devices). */
+  --bottom-inset: calc(env(safe-area-inset-bottom, 0px) / var(--z, 1));
+}
+.statusBar {
+  display: none;
+}
+
+/* Desktop demo: device frame with drawn status bar, design insets. */
+@media (min-width: 600px) and (min-height: 700px) and (hover: hover) {
+  .page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: auto;
+  }
+  .frame {
+    position: relative;
+    inset: auto;
+    left: auto;
+    top: auto;
+    flex: none;
+    width: var(--frame-w);
+    height: var(--frame-h);
+    border-radius: 55px;
+    /* Keeps fixed/absolute children inside the frame. */
+    transform: translateZ(0);
+    --top-inset: var(--status-h);
+    --bottom-inset: 35px;
+  }
+  .statusBar {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    pointer-events: none;
+  }
+}
