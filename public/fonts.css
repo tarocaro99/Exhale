@@ -1,9 +1,10 @@
-/* Font faces for Exhale. Files live in public/fonts/ (see README.md).
+/* Font faces for Exhale. Files live in public/fonts/ (see README.md). Linked from index.html with paths relative to this file,
+   so they also load when the app is served from a sub-path (GitHub Pages /Exhale/).
    NK57 Monospace and Univers LT Std are commercial; they are gitignored. */
 
 @font-face {
   font-family: 'Space Grotesk';
-  src: url('/fonts/SpaceGrotesk-Light.otf') format('opentype');
+  src: url('fonts/SpaceGrotesk-Light.otf') format('opentype');
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -11,7 +12,7 @@
 
 @font-face {
   font-family: 'Space Grotesk';
-  src: url('/fonts/SpaceGrotesk-Regular.otf') format('opentype');
+  src: url('fonts/SpaceGrotesk-Regular.otf') format('opentype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -19,7 +20,7 @@
 
 @font-face {
   font-family: 'Space Grotesk';
-  src: url('/fonts/SpaceGrotesk-Medium.otf') format('opentype');
+  src: url('fonts/SpaceGrotesk-Medium.otf') format('opentype');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -27,7 +28,7 @@
 
 @font-face {
   font-family: 'Space Grotesk';
-  src: url('/fonts/SpaceGrotesk-SemiBold.otf') format('opentype');
+  src: url('fonts/SpaceGrotesk-SemiBold.otf') format('opentype');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -35,7 +36,7 @@
 
 @font-face {
   font-family: 'Space Grotesk';
-  src: url('/fonts/SpaceGrotesk-Bold.otf') format('opentype');
+  src: url('fonts/SpaceGrotesk-Bold.otf') format('opentype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -43,7 +44,7 @@
 
 @font-face {
   font-family: 'NK57 Monospace';
-  src: url('/fonts/NK57Monospace-Regular.otf') format('opentype');
+  src: url('fonts/NK57Monospace-Regular.otf') format('opentype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -51,7 +52,7 @@
 
 @font-face {
   font-family: 'NK57 Monospace';
-  src: url('/fonts/NK57Monospace-SemiBold.otf') format('opentype');
+  src: url('fonts/NK57Monospace-SemiBold.otf') format('opentype');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -59,7 +60,7 @@
 
 @font-face {
   font-family: 'NK57 Monospace';
-  src: url('/fonts/NK57Monospace-Bold.otf') format('opentype');
+  src: url('fonts/NK57Monospace-Bold.otf') format('opentype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -67,7 +68,7 @@
 
 @font-face {
   font-family: 'Univers LT Std';
-  src: url('/fonts/UniversLTStd-Light.otf') format('opentype');
+  src: url('fonts/UniversLTStd-Light.otf') format('opentype');
   font-weight: 300;
   font-style: normal;
   font-display: swap;
