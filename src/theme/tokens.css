@@ -1,0 +1,112 @@
+/* Exhale design tokens — CLAUDE.md §4. Mirrored in tokens.ts. Architect-owned. */
+:root {
+  /* ---- Base surfaces ---- */
+  --bg: #121212;
+  --bg-overlay: rgb(18 18 18 / 0.8);
+  --surface-1: #1a1a1a;
+  --surface-2: #23262e;
+  --surface-3: #2e2e2e;
+  --glass: rgb(174 174 174 / 0.21);
+  --scrim: rgb(0 0 0 / 0.4);
+
+  /* ---- Text ---- */
+  --text: #ffffff;
+  --text-80: rgb(255 255 255 / 0.8);
+  --text-75: rgb(255 255 255 / 0.75);
+  --text-70: rgb(255 255 255 / 0.7);
+  --text-50: rgb(255 255 255 / 0.5);
+  --sage: #d6eabd;
+  --sage-80: rgb(214 234 189 / 0.8);
+  --sage-70: rgb(214 234 189 / 0.7);
+  --sage-60: rgb(214 234 189 / 0.6);
+  --sage-36: rgb(214 234 189 / 0.36);
+  --mint: #eaffd0;
+  --mint-80: rgb(234 255 208 / 0.8);
+  --muted: #9a9a9a;
+  --muted-2: #8a8a8a;
+  --sheet-title: #eef2f8;
+  --sheet-desc: #8a93a6;
+  --lilac-text: #ece8f8;
+
+  /* ---- Brand & accents ---- */
+  --lime: #abee00;
+  --green: #7ad406;
+  --green-deep: #49b90c;
+  --green-dark: #3f7d2e;
+  --green-pale: #ddffd4;
+  --coral: #ff5f41;
+  --orange: #e9702f;
+  --amber: #f0a03e;
+  --gold: #f4c96b;
+  --yellow: #ffdd1a;
+  --cream: #feffcc;
+  --peach: #ffe2a1;
+  --red: #ff3c3c;
+  --red-2: #e23b36;
+  --pink: #ff74be;
+  --blue: #6694ff;
+  --sky: #66c2ff;
+  --cyan: #66d6ff;
+  --teal: #09836b;
+  --purple: #5f3091;
+  --off-white: #efefef;
+
+  /* ---- Gradients ---- */
+  --grad-tone-dial: linear-gradient(90deg, #7ad406, #ffdd1a, #ff5f41);
+  --grad-heat-legend: linear-gradient(
+    90deg,
+    #121212,
+    #4a505e,
+    #978e7b,
+    #ffe2a1,
+    #f8c474,
+    #f0a03e,
+    #ec8736,
+    #e9702f,
+    #e65832,
+    #e23b36,
+    #d61e19
+  );
+  --grad-daily-calm: radial-gradient(circle, #ffffff 0%, #7ad406 70%, #49b90c 100%);
+  --grad-toggle-on: linear-gradient(90deg, #49b90c, #5aca9c, #66d6ff, #6694ff);
+
+  /* ---- Radii ---- */
+  --r-3: 3px;
+  --r-4: 4px;
+  --r-10: 10px;
+  --r-12: 12px;
+  --r-14: 14px;
+  --r-16: 16px;
+  --r-20: 20px;
+  --r-30: 30px;
+  --r-50: 50px;
+  --r-70: 70px;
+  --r-circle: 320px;
+
+  /* ---- Effects ---- */
+  --glow-white: 0 0 7px 0.5px #ffffff;
+  --glow-white-soft: 0 0 4px 0.5px #ffffff;
+  --glow-white-strong: 0 0 10px 1px #ffffff;
+
+  /* ---- Layout (pt == CSS px) ---- */
+  --frame-w: 402px;
+  --frame-h: 874px;
+  --status-h: 58px;
+  --header-h: 52px;
+  --tabbar-h: 84px;
+  --tabbar-content-h: 49px;
+
+  /* Safe-area insets. DeviceFrame overrides these with design values on desktop. */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* ---- Motion ---- */
+  --press-opacity: 0.6;
+  --press-scale: 0.97;
+}
+
+/* Pod themes — set data-pod-theme on a container to scope the accent. */
+[data-pod-theme='blue'] { --pod-accent: var(--sky); }
+[data-pod-theme='green'] { --pod-accent: var(--green); }
+[data-pod-theme='orange'] { --pod-accent: var(--orange); } /* TODO(design): verify vs 231:4056 */
+[data-pod-theme='pink'] { --pod-accent: var(--pink); }

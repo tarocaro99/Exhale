@@ -1,31 +1,37 @@
 # Exhale
 
-Brought to you by Dead Vapes Society, Exhale is your vape tracking platform for people who actually want to know what's going on in there.
+Clickable web-app prototype of the Exhale design (Vite + React 18 + TypeScript).
 
-Take the red pill and see your real numbers, no sugarcoating. Take the blue pill and keep vibing in blissful ignorance. We won't judge (much).
+## Run it
 
-Track it, own it, Exhale.
+Requires Node.js and npm.
 
-## About
+```sh
+npm install
+npm run dev      # dev server, exposed on the local network (--host)
+npm run build    # type-check (tsc -b) and production build to dist/
+npm run preview  # serve the production build (--host)
+```
 
-Exhale helps you track your vaping habits with real data, not vibes. Pair it with the physical Exhale module, a small attachment for your device that logs your sessions automatically, no logging, no thinking, just vibing while it tracks everything in the background.
+## Open on iPhone
 
-Log your sessions, watch your trends, and decide for yourself how deep the rabbit hole goes.
+1. Connect the iPhone and the Mac to the same Wi-Fi network.
+2. Run `npm run dev`. The terminal prints a `Network:` URL (for example `http://192.168.x.x:5173`).
+3. On the iPhone, open that URL in Safari.
+4. Tap Share, then Add to Home Screen. The app opens standalone from the home screen.
 
-## How It Works
+## Fonts
 
-1. **Attach the module** to your vape device.
-2. **Vape as usual.** The module tracks your sessions automatically, mindlessly, effortlessly.
-3. **Open the app** to see your real numbers whenever you're ready for the red pill.
+Commercial fonts are not in the repo. Place these files in `public/fonts/` before running:
 
-## Getting Started
+- `SpaceGrotesk-Light.otf`, `SpaceGrotesk-Regular.otf`, `SpaceGrotesk-Medium.otf`, `SpaceGrotesk-SemiBold.otf`, `SpaceGrotesk-Bold.otf`
+- `NK57Monospace-Regular.otf`, `NK57Monospace-SemiBold.otf`, `NK57Monospace-Bold.otf`
+- `UniversLTStd-Light.otf`
 
-More setup instructions coming soon.
+NK57 Monospace and Univers LT Std are commercial. They are gitignored (`public/fonts/NK57*`, `public/fonts/Univers*`) and must not be committed to the public repo. `@font-face` rules live in `src/theme/fonts.css`.
 
----
+## Docs
 
-**Dead Vapes Society**
-
----
-
-Built with Claude AI
+- `CLAUDE.md`: build spec (source of truth)
+- `OPEN_QUESTIONS.md`: open design questions and their defaults
+- `FIGMA_EXPORTS_NEEDED.md`: pending Figma exports
